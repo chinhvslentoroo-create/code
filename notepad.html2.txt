@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本のサイトへようこそ</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", sans-serif;
+      text-align: center;
+      color: #333;
+      background: linear-gradient(180deg, #fff 70%, #ffefef 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Нарны дугуй (日の丸) */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px;
+      height: 300px;
+      background: #e60026;
+      border-radius: 50%;
+      opacity: 0.25;
+      z-index: -1;
+    }
+
+    header {
+      padding: 60px 20px 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #e60026;
+      margin-bottom: 0.2em;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #555;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background-color: #e60026;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #b1001c;
+    }
+
+    footer {
+      margin-top: 80px;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ようこそ！</h1>
+    <p>日本の文化と美しさを感じてください 🇯🇵</p>
+  </header>
+
+  <div class="card">
+    <h2>今日の言葉</h2>
+    <p>「七転び八起き」— 何度失敗しても立ち上がる。</p>
+    <a href="#" class="btn">もっと見る</a>
+  </div>
+
+  <footer>
+    © 2025 Nippon Spirit — すべての権利を保有
+  </footer>
+</body>
+</html>
